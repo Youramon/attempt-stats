@@ -1,0 +1,18 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "youramon.attempt-stats",
+	"name": "Attempt Stats",
+	"version": "v1.0.0",
+	"developer": "youramon",
+	"description": "Average attempts per difficulty and star rating, with charts.",
+	"tags": ["interface", "offline"],
+	"dependencies": {
+		"geode.node-ids": ">=v1.25.1"
+	}
+}
